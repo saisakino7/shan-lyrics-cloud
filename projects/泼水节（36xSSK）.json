@@ -1,7 +1,7 @@
 {
  "version": 7,
  "projectName": "泼水节（36xSSK）",
- "savedAt": "2026-11-28T18:11:42.445Z",
+ "savedAt": "2026-11-28T18:12:30.326Z",
  "ui": {
   "page": "editor"
  },
@@ -961,7 +961,7 @@
    "ts": "[02:02.32]",
    "uni": "time to rise",
    "pretty": "⟦time to rise⟧",
-   "trans": "",
+   "trans": "是时候展示",
    "trans2": "",
    "trans3": "",
    "trans4": "",
