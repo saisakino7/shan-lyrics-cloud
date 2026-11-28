@@ -1,7 +1,7 @@
 {
  "version": 7,
  "projectName": "NongSao",
- "savedAt": "2026-11-28T17:30:58.643Z",
+ "savedAt": "2026-11-28T17:31:42.566Z",
  "ui": {
   "page": "editor"
  },
@@ -36,11 +36,11 @@
   ],
   "showTrans2": true,
   "showTrans3": true,
-  "showTrans4": false,
+  "showTrans4": true,
   "translate": {
    "trans": {
     "src": "uni",
-    "tl": "th"
+    "tl": "zh-CN"
    },
    "trans2": {
     "src": "uni",
@@ -48,7 +48,7 @@
    },
    "trans3": {
     "src": "uni",
-    "tl": "zh-CN"
+    "tl": "th"
    },
    "trans4": {
     "src": "uni",
