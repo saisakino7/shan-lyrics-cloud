@@ -1,7 +1,7 @@
 {
  "version": 7,
- "projectName": "傣族话",
- "savedAt": "2026-11-28T17:07:07.251Z",
+ "projectName": "Shan Language傣族话",
+ "savedAt": "2026-11-28T17:07:44.157Z",
  "ui": {
   "page": "editor"
  },
@@ -195,7 +195,7 @@
   "autoFillRepeat": true,
   "autoProtect": true,
   "showEnd": false,
-  "fileBaseName": "傣族话",
+  "fileBaseName": "Shan Language傣族话",
   "showPretty": true,
   "showTrans1": false,
   "focusCols": [
